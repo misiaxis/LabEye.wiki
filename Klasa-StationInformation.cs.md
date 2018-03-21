@@ -1,0 +1,3 @@
+Klasa z polami statycznymi, służy temu żeby wszelkie możliwe dane były scentralizowane. Inicjowana jest wraz ze startem aplikacji i domyślnie pewne pola ma ustawione domyślnie.
+
+Wszelkie dane konfiguracyjne powinny być zapisywane przy pomocy tej klasy oraz dla przejżystości kodu i nie powielania podobych metod pozyskiwania informacji również wszelkie możliwe infomacje powinny znajdować się w tej klasie
